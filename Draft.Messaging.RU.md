@@ -1,6 +1,6 @@
 # Протокол обмена (схема Ubjson)
 
-[Спецификация](https://ubjson.org/)
+[Спецификация Ubjson](https://ubjson.org/)
 
 # База
 
