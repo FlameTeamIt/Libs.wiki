@@ -10,13 +10,23 @@
     2. Контрольная сумма
 2. Полезная нагрузка
 
+## Схема сообщения
+
 В С++-структурках:
 ```cpp
 template<typename HashSum, typename Payload>
 struct Message
 {
-    std::uint32_t size;
-    HashSum sum;
+    std::int32_t size;
+    HashSum hashsum;
     Payload payload;
 };
+```
+В нотации Ubjson:
+```
+[[]
+    [l][size]
+    [H][I][?][<hashsum>]
+    [{][<payload>][}]
+[]]
 ```
