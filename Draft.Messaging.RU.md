@@ -58,16 +58,16 @@ struct PayloadBase
 В нотации Ubjson:
 ```
 [{]
-    [i][][object][S][i][?][<objectName>]
-    [i][][method][S][i][?][<methodName>]
-    [i][][data][{] ... [}]
+    [i][6][object][S][i][?][<objectName>]
+    [i][6][method][S][i][?][<methodName>]
+    [i][4][data][{] ... [}]
 [}]
 ```
 или
 ```
 [{]
     [i][6][object][S][i][?][<objectName>]
-    [i][5][method][S][i][?][<methodName>]
+    [i][6][method][S][i][?][<methodName>]
     [i][4][data][[] ... []]
 [}]
 ```
