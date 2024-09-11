@@ -1,6 +1,10 @@
 # Протокол обмена (схема Ubjson)
 
-[Спецификация Ubjson](https://ubjson.org/)
+Полезные ссылки:
+* [Спецификация Ubjson](https://ubjson.org/)
+    * [Типы данных](https://ubjson.org/type-reference/value-types/)
+    * [Контейнеры](https://ubjson.org/type-reference/container-types/)
+
 
 # База
 
@@ -22,6 +26,7 @@ struct Message
     Payload payload;
 };
 ```
+
 В нотации Ubjson:
 ```
 [[]
@@ -30,3 +35,42 @@ struct Message
     [{][<payload>][}]
 []]
 ```
+
+## HashSum
+
+Контроль целостности байтовой последовательности полезной нагрузки.
+
+Алгоритм хэширования?
+
+## Payload
+
+C++-структура:
+```cpp
+template<typename Data>
+struct PayloadBase
+{
+    const char *objectName;
+    const char *methodName;
+    Data data;
+};
+```
+
+В нотации Ubjson:
+```
+[{]
+    [i][][object][S][i][?][<objectName>]
+    [i][][method][S][i][?][<methodName>]
+    [i][][data][{] ... [}]
+[}]
+```
+или
+```
+[{]
+    [i][6][object][S][i][?][<objectName>]
+    [i][5][method][S][i][?][<methodName>]
+    [i][4][data][[] ... []]
+[}]
+```
+
+# RPC
+
