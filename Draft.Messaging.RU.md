@@ -42,6 +42,8 @@ struct Message
 
 Алгоритм хэширования?
 
+Пока на примете есть вариант HMAC, но надо криптографию поднимать ([приоритеты](https://github.com/FlameTeamIt/Libs/wiki/Priorities.RU))
+
 ## Payload
 
 C++-структура:
