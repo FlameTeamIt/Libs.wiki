@@ -16,6 +16,10 @@
 
 # Реализация (Handler)
 
+## Схема
+
+![Handler](https://github.com/user-attachments/assets/7fa258d2-2456-44a8-b807-ccf004ead697)
+
 ## Базовая идея
 
 Handler под капотом реализует многопоточную обработку очередей сокетов:
