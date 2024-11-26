@@ -1,18 +1,20 @@
 Описание асинхронной обработки сетевого трафика в библиотеке
 ========================
 
-# Используемые примитивы библиотеки
+# Примитивы
 
+Библиотечные примитивы:
 - `flame_ide::os::async::network::Registrar` ([header](https://github.com/FlameTeamIt/Libs/blob/master/include/FlameIDE/Os/Async/Network/Registrar.hpp)) - регистратор событий от сокетов; асинхронно от зарегистированных сокетов получает события и кладёт их в соответствующую очередь.
 - `flame_ide::os::network::UdpServer` ([header](https://github.com/FlameTeamIt/Libs/blob/master/include/FlameIDE/Os/Network/UdpServer.hpp)) - реализация синхронного UDP-сервера.
 - `flame_ide::os::network::UdpClient` ([header](https://github.com/FlameTeamIt/Libs/blob/master/include/FlameIDE/Os/Network/UdpClient.hpp)) - реализация синхронного UDP-клиента.
 - `flame_ide::os::network::TcpServer` ([header](https://github.com/FlameTeamIt/Libs/blob/master/include/FlameIDE/Os/Network/TcpServer.hpp)) - реализация синхронного TCP-сервера.
 - `flame_ide::os::network::TcpClient` ([header](https://github.com/FlameTeamIt/Libs/blob/master/include/FlameIDE/Os/Network/TcpClient.hpp)) - реализация синхронного TCP-клиента.
 
-# Внутренние примитивы:
-
-- Internal - PImpl
-- 
+Примитивы в обработчике:
+- `Internal` - PImpl, содержит хранилище сокетов, потоки-воркеры и регистратор сокетов
+- `Worker`
+- `udp::Storage`
+- `tcp::Storage`
 
 # Реализация (Handler)
 
