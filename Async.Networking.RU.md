@@ -11,11 +11,16 @@
 - `flame_ide::os::network::TcpClient` ([header](https://github.com/FlameTeamIt/Libs/blob/master/include/FlameIDE/Os/Network/TcpClient.hpp)) - реализация синхронного TCP-клиента.
 
 Примитивы в обработчике:
+- `ServerHandle`
+- `SessionHandle`
 - `Internal` - PImpl, содержит хранилище сокетов, потоки-воркеры и регистратор сокетов
 - `Notificator`
 - `Worker`
+- `Workers`
 - `udp::Storage`
 - `tcp::Storage`
+
+TODO: список чуть больше, @kashcheev дозаполнит
 
 # Реализация (Handler)
 
