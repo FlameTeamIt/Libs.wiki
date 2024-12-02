@@ -20,7 +20,7 @@
 - `udp::Storage`
 - `tcp::Storage`
 
-TODO: список чуть больше, @kashcheev дозаполнит
+TODO: список чуть больше, @kachsheev дозаполнит
 
 # Реализация (Handler)
 
